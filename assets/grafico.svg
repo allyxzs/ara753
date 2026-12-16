@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380">
+<rect width="720" height="380" fill="#2b2118"/>
+<text x="24" y="36" font-family="monospace" font-size="19" fill="#f3e9c8">ARA 753 — moldes derivados por operação (demo)</text>
+<text x="24" y="60" font-family="monospace" font-size="13" fill="#cbb98f">13 eventos · 8 moldes · 11 cenários · 2 duplicados cortados</text>
+<rect x="36" y="86" width="648" height="238" rx="10" fill="#24504a" stroke="#17332f" stroke-width="4"/>
+<rect x="52" y="104" width="72" height="204" fill="#1b3d38" stroke="#0f2723" stroke-width="2"/>
+<rect x="56" y="181" width="64" height="119" fill="#d9b380" stroke="#8a6d3b" stroke-width="2"/>
+<rect x="61" y="186" width="54" height="109" fill="none" stroke="#c96f2e" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="88" y="173" text-anchor="middle" font-family="monospace" font-size="17" fill="#f3e9c8">2×</text>
+<g transform="rotate(-3 88 322)"><rect x="54" y="312" width="68" height="20" fill="#f3e9c8"/><text x="88" y="326" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#333">evento-pedido-criado</text></g>
+<rect x="130" y="104" width="72" height="204" fill="#1b3d38" stroke="#0f2723" stroke-width="2"/>
+<rect x="134" y="181" width="64" height="119" fill="#d9b380" stroke="#8a6d3b" stroke-width="2"/>
+<rect x="139" y="186" width="54" height="109" fill="none" stroke="#2e7d5b" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="166" y="173" text-anchor="middle" font-family="monospace" font-size="17" fill="#f3e9c8">2×</text>
+<g transform="rotate(-3 166 322)"><rect x="132" y="312" width="68" height="20" fill="#f3e9c8"/><text x="166" y="326" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#333">get-clientes-200</text></g>
+<rect x="208" y="104" width="72" height="204" fill="#1b3d38" stroke="#0f2723" stroke-width="2"/>
+<rect x="212" y="181" width="64" height="119" fill="#d9b380" stroke="#8a6d3b" stroke-width="2"/>
+<rect x="217" y="186" width="54" height="109" fill="none" stroke="#b3261e" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="244" y="173" text-anchor="middle" font-family="monospace" font-size="17" fill="#f3e9c8">2×</text>
+<g transform="rotate(-3 244 322)"><rect x="210" y="312" width="68" height="20" fill="#f3e9c8"/><text x="244" y="326" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#333">get-pedidos-id-200</text></g>
+<rect x="286" y="104" width="72" height="204" fill="#1b3d38" stroke="#0f2723" stroke-width="2"/>
+<rect x="290" y="223" width="64" height="77" fill="#d9b380" stroke="#8a6d3b" stroke-width="2"/>
+<rect x="295" y="228" width="54" height="67" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="322" y="215" text-anchor="middle" font-family="monospace" font-size="17" fill="#f3e9c8">1×</text>
+<g transform="rotate(-3 322 322)"><rect x="288" y="312" width="68" height="20" fill="#f3e9c8"/><text x="322" y="326" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#333">post-login-200</text></g>
+<rect x="364" y="104" width="72" height="204" fill="#1b3d38" stroke="#0f2723" stroke-width="2"/>
+<rect x="368" y="223" width="64" height="77" fill="#d9b380" stroke="#8a6d3b" stroke-width="2"/>
+<rect x="373" y="228" width="54" height="67" fill="none" stroke="#8a6d1f" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="400" y="215" text-anchor="middle" font-family="monospace" font-size="17" fill="#f3e9c8">1×</text>
+<g transform="rotate(-3 400 322)"><rect x="366" y="312" width="68" height="20" fill="#f3e9c8"/><text x="400" y="326" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#333">post-login-401</text></g>
+<rect x="442" y="104" width="72" height="204" fill="#1b3d38" stroke="#0f2723" stroke-width="2"/>
+<rect x="446" y="223" width="64" height="77" fill="#d9b380" stroke="#8a6d3b" stroke-width="2"/>
+<rect x="451" y="228" width="54" height="67" fill="none" stroke="#5b4a8a" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="478" y="215" text-anchor="middle" font-family="monospace" font-size="17" fill="#f3e9c8">1×</text>
+<g transform="rotate(-3 478 322)"><rect x="444" y="312" width="68" height="20" fill="#f3e9c8"/><text x="478" y="326" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#333">post-pagamentos-201</text></g>
+<rect x="520" y="104" width="72" height="204" fill="#1b3d38" stroke="#0f2723" stroke-width="2"/>
+<rect x="524" y="138" width="64" height="162" fill="#d9b380" stroke="#8a6d3b" stroke-width="2"/>
+<rect x="529" y="143" width="54" height="152" fill="none" stroke="#0f766e" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="556" y="130" text-anchor="middle" font-family="monospace" font-size="17" fill="#f3e9c8">3×</text>
+<g transform="rotate(-3 556 322)"><rect x="522" y="312" width="68" height="20" fill="#f3e9c8"/><text x="556" y="326" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#333">post-pedidos-201</text></g>
+<rect x="598" y="104" width="72" height="204" fill="#1b3d38" stroke="#0f2723" stroke-width="2"/>
+<rect x="602" y="223" width="64" height="77" fill="#d9b380" stroke="#8a6d3b" stroke-width="2"/>
+<rect x="607" y="228" width="54" height="67" fill="none" stroke="#9a3412" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="634" y="215" text-anchor="middle" font-family="monospace" font-size="17" fill="#f3e9c8">1×</text>
+<g transform="rotate(-3 634 322)"><rect x="600" y="312" width="68" height="20" fill="#f3e9c8"/><text x="634" y="326" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#333">post-pedidos-422</text></g>
+<text x="360" y="362" text-anchor="middle" font-family="monospace" font-size="13" fill="#cbb98f">caixa de moldes · sensíveis mascarados · só 127.0.0.1:7530</text>
+</svg>
